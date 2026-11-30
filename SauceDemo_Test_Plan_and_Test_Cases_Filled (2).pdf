@@ -1,0 +1,1921 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 4 0 R 9 0 R 13 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 4682
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 774.0181 22.67717 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 535.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (Test Plan and Test Cases - SauceDemo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 520.2598 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13 TL /F1 9.5 Tf 0 0 0 rg (Website: https://www.saucedemo.com  ) Tj ( ) Tj (|) Tj ( ) Tj (  Tester: Adhul Krishna TM  ) Tj ( ) Tj (|) Tj ( ) Tj (  Date tested: ____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 497.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (About this project) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 468.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.5 Tm /F1 9.5 Tf 13 TL (SauceDemo is a practice online shop made for testers. I chose it to practise writing a test plan and test cases and then running them by hand. This is manual testing only, no) Tj T* (automation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 445.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (What I am testing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 429.2598 cm
+q
+BT 1 0 0 1 2 3.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 9.5 Tf 13 TL (Login \(valid and invalid\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 414.2598 cm
+q
+BT 1 0 0 1 2 3.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 9.5 Tf 13 TL (Product page and sorting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 399.2598 cm
+q
+BT 1 0 0 1 2 3.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 9.5 Tf 13 TL (Adding and removing items in the cart) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 384.2598 cm
+q
+BT 1 0 0 1 2 3.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 9.5 Tf 13 TL (Checkout, including a missing field) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 369.2598 cm
+q
+BT 1 0 0 1 2 3.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 9.5 Tf 13 TL (Logout) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 346.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (What I am not testing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 330.2598 cm
+q
+BT 1 0 0 1 2 3.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 9.5 Tf 13 TL (Speed / load, security, and automation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 315.2598 cm
+q
+BT 1 0 0 1 2 3.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 9.5 Tf 13 TL (Browsers other than Chrome) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 300.2598 cm
+q
+BT 1 0 0 1 2 3.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 9.5 Tf 13 TL (Phone apps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 277.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (How I will test) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 248.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.5 Tm /F1 9.5 Tf 13 TL (I will run each test case in order on the live site, write down what actually happens, and mark it Pass or Fail. If something fails I will take a screenshot and fill in a bug report \(last) Tj T* (page\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 225.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Test setup) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.51969 150.2598 cm
+q
+.901961 .901961 .901961 rg
+n 0 72 756.8504 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Item) Tj T* ET
+Q
+Q
+q
+1 0 0 1 155.3701 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Details) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Browser) Tj T* ET
+Q
+Q
+q
+1 0 0 1 155.3701 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Chrome \(version: ________ \)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Device / OS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 155.3701 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Login accounts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 155.3701 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (standard_user and locked_out_user, password secret_sauce \(shown on the login page\)) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0 0 0 RG
+.6 w
+n 0 72 m 756.8504 72 l S
+n 0 0 m 756.8504 0 l S
+n 0 0 m 0 72 l S
+n 756.8504 0 m 756.8504 72 l S
+n 0 54 m 756.8504 54 l S
+n 0 36 m 756.8504 36 l S
+n 0 18 m 756.8504 18 l S
+n 151.3701 0 m 151.3701 72 l S
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 841.8898 595.2756 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+407 519.5 75 13 re
+f*
+0 0 0 rg
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 408 521.8 Tm
+(30 Nov 2026) Tj
+T*
+ET
+1 1 1 rg
+n
+264.5 189 50 12 re
+f*
+0 0 0 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 265.4 191 Tm
+(Latest \057 N\057A \051) Tj
+T*
+ET
+1 1 1 rg
+n
+197 171 120 12 re
+f*
+0 0 0 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 197.9 173 Tm
+(Windows 11) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 11 0 R
+/F2 8 0 R
+/F2-0 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 12903
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 774.0181 22.67717 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 535.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (Test Cases) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 520.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Actual Result and Status are filled in after running each test.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 514.2598 cm
+Q
+q
+1 0 0 1 42.51969 78.25984 cm
+q
+.901961 .901961 .901961 rg
+n 0 436 756.8504 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 422 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (ID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 422 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Test case) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 422 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Steps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 422 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Data used) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 422 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Expected result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 422 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Actual result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 715.4394 422 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Status) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 404 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 393 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Login with correct) Tj T* (username and password) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 382 cm
+q
+BT 1 0 0 1 0 24.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Open saucedemo.com) Tj  T* (2. Type username and password) Tj  T* (3. Click Login) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 393 cm
+q
+BT 1 0 0 1 0 13.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (standard_user) Tj  T* (secret_sauce) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 404 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Products page opens and shows 6 items.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 415 cm
+Q
+q
+1 0 0 1 715.4394 415 cm
+Q
+q
+1 0 0 1 4 364 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC02) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 353 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Login with wrong) Tj T* (password) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 342 cm
+q
+BT 1 0 0 1 0 24.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Type a correct username) Tj  T* (2. Type a wrong password) Tj  T* (3. Click Login) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 353 cm
+q
+BT 1 0 0 1 0 13.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (standard_user) Tj  T* (wrong123) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 353 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Stays on login page. Error says username) Tj T* (and password do not match.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 375 cm
+Q
+q
+1 0 0 1 715.4394 375 cm
+Q
+q
+1 0 0 1 4 324 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC03) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 313 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Login with username left) Tj T* (empty) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 302 cm
+q
+BT 1 0 0 1 0 24.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Leave username empty) Tj  T* (2. Type password) Tj  T* (3. Click Login) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 313 cm
+q
+BT 1 0 0 1 0 13.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (\(empty\)) Tj  T* (secret_sauce) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 324 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Error says username is required.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 335 cm
+Q
+q
+1 0 0 1 715.4394 335 cm
+Q
+q
+1 0 0 1 4 284 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC04) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 273 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Login with password left) Tj T* (empty) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 262 cm
+q
+BT 1 0 0 1 0 24.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Type username) Tj  T* (2. Leave password empty) Tj  T* (3. Click Login) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 273 cm
+q
+BT 1 0 0 1 0 13.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (standard_user) Tj  T* (\(empty\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 284 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Error says password is required.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 295 cm
+Q
+q
+1 0 0 1 715.4394 295 cm
+Q
+q
+1 0 0 1 4 244 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC05) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 233 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Login with the locked out) Tj T* (user) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 233 cm
+q
+BT 1 0 0 1 0 13.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Type locked out username and password) Tj  T* (2. Click Login) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 233 cm
+q
+BT 1 0 0 1 0 13.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (locked_out_user) Tj  T* (secret_sauce) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 233 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Error says this user has been locked out.) Tj T* (Does not log in.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 255 cm
+Q
+q
+1 0 0 1 715.4394 255 cm
+Q
+q
+1 0 0 1 4 215 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC06) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 204 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Products page shows all) Tj T* (items) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 204 cm
+q
+BT 1 0 0 1 0 13.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Log in as standard_user) Tj  T* (2. Look at the products page) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 204 cm
+q
+BT 1 0 0 1 0 13.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (standard_user) Tj  T* (secret_sauce) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 204 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (6 products, each with name, price and an) Tj T* (Add to cart button.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 226 cm
+Q
+q
+1 0 0 1 715.4394 226 cm
+Q
+q
+1 0 0 1 4 186 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC07) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 186 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Sort by price, low to high) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 164 cm
+q
+BT 1 0 0 1 0 24.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Log in) Tj  T* (2. Open the sort dropdown) Tj  T* (3. Choose Price \(low to high\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 186 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (-) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Cheapest product is first, most expensive) Tj T* (is last.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 197 cm
+Q
+q
+1 0 0 1 715.4394 197 cm
+Q
+q
+1 0 0 1 4 146 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC08) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 146 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Sort by name, Z to A) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 124 cm
+q
+BT 1 0 0 1 0 24.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Log in) Tj  T* (2. Open the sort dropdown) Tj  T* (3. Choose Name \(Z to A\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 146 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (-) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 135 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Products are in reverse alphabetical) Tj T* (order.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 157 cm
+Q
+q
+1 0 0 1 715.4394 157 cm
+Q
+q
+1 0 0 1 4 106 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC09) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 106 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Add one item to cart) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 95 cm
+q
+BT 1 0 0 1 0 13.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Log in) Tj  T* (2. Click Add to cart on any product) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 106 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Any product) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 95 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Button changes to Remove. Cart icon) Tj T* (shows 1.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 117 cm
+Q
+q
+1 0 0 1 715.4394 117 cm
+Q
+q
+1 0 0 1 4 77 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 77 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Remove item from cart) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 55 cm
+q
+BT 1 0 0 1 0 24.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Log in and add a product) Tj  T* (2. Open the cart) Tj  T* (3. Click Remove) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 77 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Any product) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Item is gone from the cart. Cart icon) Tj T* (shows no number.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 88 cm
+Q
+q
+1 0 0 1 715.4394 88 cm
+Q
+q
+1 0 0 1 4 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Checkout with all details) Tj T* (filled) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 4 cm
+q
+BT 1 0 0 1 0 35.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Log in, add a product) Tj  T* (2. Open cart, click Checkout) Tj  T* (3. Fill the form, click Continue) Tj  T* (4. Click Finish) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 15 cm
+q
+BT 1 0 0 1 0 24.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (First: Adhul) Tj  T* (Last: Krishna) Tj  T* (Postal: 400001) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 15 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 24.5 Tm /F1 8.5 Tf 11 TL (Order summary shows the item and total.) Tj T* (After Finish, a thank you message) Tj T* (appears.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 48 cm
+Q
+q
+1 0 0 1 715.4394 48 cm
+Q
+q
+1 J
+1 j
+0 0 0 RG
+.6 w
+n 0 436 m 756.8504 436 l S
+n 0 0 m 0 436 l S
+n 756.8504 0 m 756.8504 436 l S
+n 0 0 m 756.8504 0 l S
+n 0 418 m 756.8504 418 l S
+n 0 378 m 756.8504 378 l S
+n 0 338 m 756.8504 338 l S
+n 0 298 m 756.8504 298 l S
+n 0 258 m 756.8504 258 l S
+n 0 229 m 756.8504 229 l S
+n 0 200 m 756.8504 200 l S
+n 0 160 m 756.8504 160 l S
+n 0 120 m 756.8504 120 l S
+n 0 91 m 756.8504 91 l S
+n 0 51 m 756.8504 51 l S
+n 37.84252 0 m 37.84252 436 l S
+n 143.8016 0 m 143.8016 436 l S
+n 348.1512 0 m 348.1512 436 l S
+n 438.9732 0 m 438.9732 436 l S
+n 605.4803 0 m 605.4803 436 l S
+n 711.4394 0 m 711.4394 436 l S
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 841.8898 595.2756 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 483 Tm
+(Products page opened and) Tj
+T*
+ET
+BT
+1 0 0 1 652 473.5 Tm
+(displayed all 6 items as) Tj
+T*
+ET
+BT
+1 0 0 1 652 464 Tm
+(expected\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 483 Tm
+(Pass) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 443 Tm
+(Stayed on login page\073 error) Tj
+T*
+ET
+BT
+1 0 0 1 652 433.5 Tm
+(message \047Username and) Tj
+T*
+ET
+BT
+1 0 0 1 652 424 Tm
+(password do not match\047) Tj
+T*
+ET
+BT
+1 0 0 1 652 414.5 Tm
+(appeared\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 443 Tm
+(Pass) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 403 Tm
+(Error message \047Username) Tj
+T*
+ET
+BT
+1 0 0 1 652 393.5 Tm
+(is required\047 appeared as) Tj
+T*
+ET
+BT
+1 0 0 1 652 384 Tm
+(expected\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 403 Tm
+(Pass) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 363 Tm
+(Error message \047Password) Tj
+T*
+ET
+BT
+1 0 0 1 652 353.5 Tm
+(is required\047 appeared as) Tj
+T*
+ET
+BT
+1 0 0 1 652 344 Tm
+(expected\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 363 Tm
+(Pass) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 323 Tm
+(Error message \047Sorry\054 this) Tj
+T*
+ET
+BT
+1 0 0 1 652 313.5 Tm
+(user has been locked out\047) Tj
+T*
+ET
+BT
+1 0 0 1 652 304 Tm
+(appeared\073 login blocked\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 323 Tm
+(Pass) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 294 Tm
+(All 6 products displayed) Tj
+T*
+ET
+BT
+1 0 0 1 652 284.5 Tm
+(with name\054 price\054 and Add) Tj
+T*
+ET
+BT
+1 0 0 1 652 275 Tm
+(to cart button\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 294 Tm
+(Pass) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 265 Tm
+(Sorted properly from lowest) Tj
+T*
+ET
+BT
+1 0 0 1 652 255.5 Tm
+(price \050\0447\05699\051 to highest) Tj
+T*
+ET
+BT
+1 0 0 1 652 246 Tm
+(\050\04449\05699\051\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 265 Tm
+(Pass) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 225 Tm
+(Products sorted in reverse) Tj
+T*
+ET
+BT
+1 0 0 1 652 215.5 Tm
+(alphabetical order \050Z to A\051) Tj
+T*
+ET
+BT
+1 0 0 1 652 206 Tm
+(as expected\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 225 Tm
+(Pass) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 185 Tm
+(Button changed to Remove) Tj
+T*
+ET
+BT
+1 0 0 1 652 175.5 Tm
+(and cart badge updated to) Tj
+T*
+ET
+BT
+1 0 0 1 652 166 Tm
+(1\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 185 Tm
+(Pass) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 156 Tm
+(Item removed from cart) Tj
+T*
+ET
+BT
+1 0 0 1 652 146.5 Tm
+(and cart badge cleared\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 156 Tm
+(Pass) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 116 Tm
+(Order summary displayed) Tj
+T*
+ET
+BT
+1 0 0 1 652 106.5 Tm
+(item and total\073 thank you) Tj
+T*
+ET
+BT
+1 0 0 1 652 97 Tm
+(message appeared after) Tj
+T*
+ET
+BT
+1 0 0 1 652 87.5 Tm
+(Finish\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 116 Tm
+(Pass) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 15 0 R
+/F2 8 0 R
+/F2-0 16 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 8384
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 774.0181 22.67717 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 42.51969 395.2598 cm
+q
+.901961 .901961 .901961 rg
+n 0 160 756.8504 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 146 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (ID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 146 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Test case) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 146 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Steps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 146 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Data used) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 146 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Expected result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 146 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Actual result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 715.4394 146 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Status) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 128 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 117 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Checkout with first name) Tj T* (empty) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 95 cm
+q
+BT 1 0 0 1 0 35.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Log in, add a product) Tj  T* (2. Open cart, click Checkout) Tj  T* (3. Leave first name empty, fill the rest) Tj  T* (4. Click Continue) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 106 cm
+q
+BT 1 0 0 1 0 24.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (First: \(empty\)) Tj  T* (Last: Krishna) Tj  T* (Postal: 400001) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 117 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Error says first name is required. Stays on) Tj T* (the same page.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 139 cm
+Q
+q
+1 0 0 1 715.4394 139 cm
+Q
+q
+1 0 0 1 4 77 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Cart still has item after) Tj T* (Continue Shopping) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 55 cm
+q
+BT 1 0 0 1 0 24.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Log in, add a product) Tj  T* (2. Open cart, click Continue Shopping) Tj  T* (3. Open the cart again) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 77 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Any product) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Item is still in the cart. Cart count is the) Tj T* (same.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 88 cm
+Q
+q
+1 0 0 1 715.4394 88 cm
+Q
+q
+1 0 0 1 4 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (TC14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.84252 37 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Logout) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.8016 4 cm
+q
+BT 1 0 0 1 0 35.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (1. Log in) Tj  T* (2. Open the menu at top left) Tj  T* (3. Click Logout) Tj  T* (4. Press browser Back button) Tj T* ET
+Q
+Q
+q
+1 0 0 1 352.1512 26 cm
+q
+BT 1 0 0 1 0 13.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (standard_user) Tj  T* (secret_sauce) Tj T* ET
+Q
+Q
+q
+1 0 0 1 442.9732 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F1 8.5 Tf 11 TL (Login page opens. Back button does not) Tj T* (show the products page again.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 609.4803 48 cm
+Q
+q
+1 0 0 1 715.4394 48 cm
+Q
+q
+1 J
+1 j
+0 0 0 RG
+.6 w
+n 0 160 m 756.8504 160 l S
+n 0 142 m 0 160 l S
+n 0 0 m 0 142 l S
+n 756.8504 142 m 756.8504 160 l S
+n 756.8504 0 m 756.8504 142 l S
+n 0 0 m 756.8504 0 l S
+n 0 142 m 756.8504 142 l S
+n 37.84252 142 m 37.84252 160 l S
+n 143.8016 142 m 143.8016 160 l S
+n 348.1512 142 m 348.1512 160 l S
+n 438.9732 142 m 438.9732 160 l S
+n 605.4803 142 m 605.4803 160 l S
+n 711.4394 142 m 711.4394 160 l S
+n 0 91 m 756.8504 91 l S
+n 0 51 m 756.8504 51 l S
+n 37.84252 0 m 37.84252 142 l S
+n 143.8016 0 m 143.8016 142 l S
+n 348.1512 0 m 348.1512 142 l S
+n 438.9732 0 m 438.9732 142 l S
+n 605.4803 0 m 605.4803 142 l S
+n 711.4394 0 m 711.4394 142 l S
+Q
+Q
+Q
+q
+1 0 0 1 48.51969 385.2598 cm
+Q
+q
+1 0 0 1 48.51969 362.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Result Summary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 193.8898 323.2598 cm
+q
+.901961 .901961 .901961 rg
+n 0 36 454.1102 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Total) Tj T* ET
+Q
+Q
+q
+1 0 0 1 117.5276 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Passed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 231.0551 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Failed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 344.5827 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Not run) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 117.5276 15 cm
+Q
+q
+1 0 0 1 231.0551 15 cm
+Q
+q
+1 0 0 1 344.5827 15 cm
+Q
+q
+1 J
+1 j
+0 0 0 RG
+.6 w
+n 0 36 m 454.1102 36 l S
+n 0 0 m 454.1102 0 l S
+n 0 0 m 0 36 l S
+n 454.1102 0 m 454.1102 36 l S
+n 0 18 m 454.1102 18 l S
+n 113.5276 0 m 113.5276 36 l S
+n 227.0551 0 m 227.0551 36 l S
+n 340.5827 0 m 340.5827 36 l S
+Q
+Q
+Q
+q
+1 0 0 1 48.51969 300.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Notes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 284.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (______________________________________________________________________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 269.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (______________________________________________________________________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 246.2598 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Bug Report \(copy this for each failed test\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.51969 99.25984 cm
+q
+.901961 .901961 .901961 rg
+n 0 144 756.8504 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 130 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Field) Tj T* ET
+Q
+Q
+q
+1 0 0 1 215.9181 130 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Details) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Bug no. / Test case) Tj T* ET
+Q
+Q
+q
+1 0 0 1 215.9181 123 cm
+Q
+q
+1 0 0 1 4 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Short title) Tj T* ET
+Q
+Q
+q
+1 0 0 1 215.9181 105 cm
+Q
+q
+1 0 0 1 4 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Steps to reproduce) Tj T* ET
+Q
+Q
+q
+1 0 0 1 215.9181 87 cm
+Q
+q
+1 0 0 1 4 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Expected result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 215.9181 69 cm
+Q
+q
+1 0 0 1 4 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Actual result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 215.9181 51 cm
+Q
+q
+1 0 0 1 4 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Severity \(Low / Medium / High\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 215.9181 33 cm
+Q
+q
+1 0 0 1 4 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Screenshot file name) Tj T* ET
+Q
+Q
+q
+1 0 0 1 215.9181 15 cm
+Q
+q
+1 J
+1 j
+0 0 0 RG
+.6 w
+n 0 144 m 756.8504 144 l S
+n 0 0 m 756.8504 0 l S
+n 0 0 m 0 144 l S
+n 756.8504 0 m 756.8504 144 l S
+n 0 126 m 756.8504 126 l S
+n 0 108 m 756.8504 108 l S
+n 0 90 m 756.8504 90 l S
+n 0 72 m 756.8504 72 l S
+n 0 54 m 756.8504 54 l S
+n 0 36 m 756.8504 36 l S
+n 0 18 m 756.8504 18 l S
+n 211.9181 0 m 211.9181 144 l S
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 841.8898 595.2756 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 524 Tm
+(Error message \047First Name) Tj
+T*
+ET
+BT
+1 0 0 1 652 514.5 Tm
+(is required\047 appeared\073) Tj
+T*
+ET
+BT
+1 0 0 1 652 505 Tm
+(stayed on checkout page\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 524 Tm
+(Pass) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 473 Tm
+(Returned to products page) Tj
+T*
+ET
+BT
+1 0 0 1 652 463.5 Tm
+(and item remained in cart) Tj
+T*
+ET
+BT
+1 0 0 1 652 454 Tm
+(with same count\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 473 Tm
+(Pass) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 652 433 Tm
+(Logged out to login page\073) Tj
+T*
+ET
+BT
+1 0 0 1 652 423.5 Tm
+(browser Back button did) Tj
+T*
+ET
+BT
+1 0 0 1 652 414 Tm
+(not reopen products page\056) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 758 433 Tm
+(Pass) Tj
+T*
+ET
+0.07451 0.45098 0.2 rg
+BT
+/F2-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 311.4 328 Tm
+(14) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 424.9 328 Tm
+(0) Tj
+T*
+ET
+BT
+1 0 0 1 538.5 328 Tm
+(0) Tj
+T*
+ET
+0 0 0 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 48.5 288 Tm
+(All 14 manual test cases executed on SauceDemo passed with no defects found\073 no bug report needed\056) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000126 00000 n 
+0000000175 00000 n 
+0000000418 00000 n 
+0000005152 00000 n 
+0000005259 00000 n 
+0000005366 00000 n 
+0000005478 00000 n 
+0000005736 00000 n 
+0000018693 00000 n 
+0000018801 00000 n 
+0000018914 00000 n 
+0000019173 00000 n 
+0000027610 00000 n 
+0000027718 00000 n 
+trailer
+<<
+/Size 17
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+27831
+%%EOF
